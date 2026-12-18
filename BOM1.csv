@@ -2,8 +2,8 @@ Item name,Qty,Price (total) USD,Item links,Notes
 ESP32-WROOM-32E-N4,1,$2.85,https://www.lcsc.com/product-detail/C473012.html,Procesor Espressif
 AMS1117-3.3,1,$0.12,https://www.lcsc.com/product-detail/C6186.html,3.3V LDO Voltage Regulator
 PCM5102AIPWR,1,$2.74,https://www.lcsc.com/product-detail/C1520792.html,I2S Audio DAC Chip
-Display:CR2013-MI2120,1,,https://www.aliexpress.com/item/1005004557916570.html,2.8 inch tft display
-CP2102N-A02-GQFN24R,1,,https://www.lcsc.com/product-detail/C969151.html,USB-to-UART Bridge
+Display:CR2013-MI2120,1,$8.25,https://www.aliexpress.com/item/1005004557916570.html,2.8 inch tft display
+CP2102N-A02-GQFN24R,1,$1.99,https://www.lcsc.com/product-detail/C969151.html,USB-to-UART Bridge
 NPN Transistor,2,$0.60,https://www.lcsc.com/product-detail/C2131.html,NPN Transistor
 TYPE-C 16PIN 2MD(073),1,$1.41,https://www.lcsc.com/product-detail/C2765186.html,USB type c16pin
 Micro_SD_Card-DM3AT-SF-PEJM5,1,$0.89,https://www.lcsc.com/product-detail/C49260564.html,Micro sd card slot

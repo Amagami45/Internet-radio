@@ -1,37 +1,27 @@
-Item name; Qty; Price (total) USD;Item links;Notes
+Item name;Qty;Price (total) USD;Item links;Notes
 ESP32-WROOM-32E-N4;1;$2.85;https://www.lcsc.com/product-detail/C473012.html;Procesor Espressif
-AMS1117-3.3;1;$0.12;https://www.lcsc.com/product-detail/C6186.html?s_z=n_q_C6186&globalKeyword=C6186; 3.3V LDO Voltage Regulator
-PCM5102AIPWR;1;$2.74;https://www.lcsc.com/product-detail/C1520792.html?s_z=n_q_PCM5102A; I2S Audio DAC Chip
-Display:CR2013-MI2120;1;https://www.aliexpress.com/item/1005004557916570.html?spm=a2g0o.productlist.main.6.7bb83a601cxqzo&algo_pvid=cb131956-3bb7-47ed-a04a-01dfacea0206&algo_exp_id=cb131956-3bb7-47ed-a04a-01dfacea0206-5&pdp_ext_f=%7B%22order%22%3A%224953%22%2C%22spu_best_type%22%3A%22price%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21CZK%21174.15%21174.15%21%21%217.41%217.41%21%4021038c6f17974996010947704e1166%2112000056542446061%21sea%21CZ%210%21X%211%210%21n_tag%3A-29919%3Bd%3A20c6d536%3Bm03_new_user%3A-29895&curPageLogUid=M6Xz82xHBsdx&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005004557916570%7C_p_origin_prod%3A;2,8 inch tft display
-CP2102N-A02-GQFN24R;1;https://www.lcsc.com/product-detail/C969151.html?s_z=n_q_CP2102N-A02-GQFN24R;USB-to-UART Bridge
-NPN Transistor;2;$0.6;https://www.lcsc.com/product-detail/C2131.html?s_z=n_q_%2509C2131&globalKeyword=%2509C2131;NPN Transistor
-TYPE-C 16PIN 2MD(073);1;$1.41;https://www.lcsc.com/product-detail/C2765186.html?s_z=n_q_C2765186&globalKeyword=C2765186; USB type c16pin
-Micro_SD_Card-DM3AT-SF-PEJM5;1;$0,89;https://www.lcsc.com/product-detail/C49260564.html?s_z=n_q_DM3AT-SF-PEJM5; Micro sd card slot
-4-Pin Header (Audio Out);1;$0,16;https://www.lcsc.com/product-detail/C32713270.html?s_z=n_q_p_Header-1x4P-2.54;
-RotaryEncoder_Switch;1;$1.89;https://www.lcsc.com/product-detail/C361165.html?s_z=n_q_p_RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm;knob needed
-Cherry mx 1.00;5;$2.8;https://www.aliexpress.com/item/1005004285423123.html?spm=a2g0o.detail.pcDetailTopMoreOtherSeller.3.1883esjoesjoQe&gps-id=pcDetailTopMoreOtherSeller&scm=1007.40050.354490.0&scm_id=1007.40050.354490.0&scm-url=1007.40050.354490.0&pvid=c436d176-2a1c-4705-a676-ce5de8fef083&_t=gps-id%3ApcDetailTopMoreOtherSeller%2Cscm-url%3A1007.40050.354490.0%2Cpvid%3Ac436d176-2a1c-4705-a676-ce5de8fef083%2Ctpp_buckets%3A668%232846%238110%231995&isseo=y&pdp_ext_f=%7B%22order%22%3A%2213530%22%2C%22spu_best_type%22%3A%22price%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%2230050%22%2C%22fromPage%22%3A%22recommend%22%7D&pdp_npi=6%40dis%21USD%212.71%212.80%21%21%212.71%212.80%21%402103849717976013478881752e1026%2112000028628937373%21rec%21CZ%217857388141%21XZ%211%210%21n_tag%3A-29919%3Bd%3A5a653638%3Bm03_new_user%3A-29895&utparam-url=scene%3ApcDetailTopMoreOtherSeller%7Cquery_from%3A%7Cx_object_id%3A1005004285423123%7C_p_origin_prod%3A;without keycaps
-Keycaps;5;$5,82;https://www.aliexpress.com/item/1005009384684664.html?spm=a2g0o.productlist.main.41.686c298brYVUrf&algo_pvid=0fe08809-b147-40e0-b803-8ef001194071&algo_exp_id=0fe08809-b147-40e0-b803-8ef001194071-40&pdp_ext_f=%7B%22order%22%3A%22352%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%215.82%215.82%21%21%215.82%215.82%21%402103956a17976016440234787e1047%2112000048938717322%21sea%21CZ%217857388141%21X%211%210%21n_tag%3A-29919%3Bd%3A5a653638%3Bm03_new_user%3A-29895&curPageLogUid=gfmGdq89NT40&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005009384684664%7C_p_origin_prod%3A;my pick
-5.1k Resistor 0603;2;$0.15;https://www.lcsc.com/product-detail/C23186.html?s_z=n_q_C23186&globalKeyword=C23186;thinking about bigger ones
-10k Resistor 0603;10;$0.17;https://www.lcsc.com/product-detail/C25804.html?s_z=n_q_C25804&globalKeyword=C25804;same
-470R Resistor 0603;2;$0.2;https://www.lcsc.com/product-detail/C23179.html?s_z=n_q_%2509C23179&globalKeyword=%2509C23179;same
-4.7k Resistor 0603;1;$0.16;https://www.lcsc.com/product-detail/C23162.html?s_z=n_q_C23162&globalKeyword=C23162;same
-1k Resistor 0603;2;$0.15;https://www.lcsc.com/product-detail/C21190.html?s_z=n_q_C21190&globalKeyword=C21190;same
-2.2uF Capacitor 0603;2;$0.55;https://www.lcsc.com/product-detail/C1607.html?s_z=n_q_CL10A225KP8NNNC;same
-1uF Capacitor 0603;2;$0.44;https://www.lcsc.com/product-detail/C15849.html?s_z=n_q_%2509C15849&globalKeyword=%2509C15849;same
-100nF Capacitor 0603;9;$0.44;https://www.lcsc.com/product-detail/C14663.html?s_z=n_q_%2509C14663&globalKeyword=%2509C14663;same
-10uF Capacitor 0603;2;$0.21;https://www.lcsc.com/product-detail/C19702.html?s_z=n_q_C19702&globalKeyword=C19702;same
-2.2nF Capacitor 0603;2;$0.64;https://www.lcsc.com/product-detail/C16033.html?s_z=n_q_%2509CL10B222KB8NNNC;same
-4.7uF Capacitor 0603;2;$0,14;https://www.lcsc.com/product-detail/C19666.html?s_z=n_q_C19666&globalKeyword=C19666;same
-
-
-
-
-
-
-
-
-
-
+AMS1117-3.3;1;$0.12;https://www.lcsc.com/product-detail/C6186.html;3.3V LDO Voltage Regulator
+PCM5102AIPWR;1;$2.74;https://www.lcsc.com/product-detail/C1520792.html;I2S Audio DAC Chip
+Display:CR2013-MI2120;1;;https://www.aliexpress.com/item/1005004557916570.html;2.8 inch tft display
+CP2102N-A02-GQFN24R;1;;https://www.lcsc.com/product-detail/C969151.html;USB-to-UART Bridge
+NPN Transistor;2;$0.60;https://www.lcsc.com/product-detail/C2131.html;NPN Transistor
+TYPE-C 16PIN 2MD(073);1;$1.41;https://www.lcsc.com/product-detail/C2765186.html;USB type c16pin
+Micro_SD_Card-DM3AT-SF-PEJM5;1;$0.89;https://www.lcsc.com/product-detail/C49260564.html;Micro sd card slot
+4-Pin Header (Audio Out);1;$0.16;https://www.lcsc.com/product-detail/C32713270.html;
+RotaryEncoder_Switch;1;$1.89;https://www.lcsc.com/product-detail/C361165.html;knob needed
+Cherry mx 1.00;5;$2.80;https://www.aliexpress.com/item/1005004285423123.html;without keycaps
+Keycaps;5;$5.82;https://www.aliexpress.com/item/1005009384684664.html;my pick
+5.1k Resistor 0603;2;$0.15;https://www.lcsc.com/product-detail/C23186.html;thinking about bigger ones
+10k Resistor 0603;10;$0.17;https://www.lcsc.com/product-detail/C25804.html;same
+470R Resistor 0603;2;$0.20;https://www.lcsc.com/product-detail/C23179.html;same
+4.7k Resistor 0603;1;$0.16;https://www.lcsc.com/product-detail/C23162.html;same
+1k Resistor 0603;2;$0.15;https://www.lcsc.com/product-detail/C21190.html;same
+2.2uF Capacitor 0603;2;$0.55;https://www.lcsc.com/product-detail/C1607.html;same
+1uF Capacitor 0603;2;$0.44;https://www.lcsc.com/product-detail/C15849.html;same
+100nF Capacitor 0603;9;$0.44;https://www.lcsc.com/product-detail/C14663.html;same
+10uF Capacitor 0603;2;$0.21;https://www.lcsc.com/product-detail/C19702.html;same
+2.2nF Capacitor 0603;2;$0.64;https://www.lcsc.com/product-detail/C16033.html;same
+4.7uF Capacitor 0603;2;$0.14;https://www.lcsc.com/product-detail/C19666.html;same
 
 
 

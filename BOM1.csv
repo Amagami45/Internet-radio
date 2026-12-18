@@ -1,27 +1,27 @@
-Item name;Qty;Price (total) USD;Item links;Notes
-ESP32-WROOM-32E-N4;1;$2.85;https://www.lcsc.com/product-detail/C473012.html;Procesor Espressif
-AMS1117-3.3;1;$0.12;https://www.lcsc.com/product-detail/C6186.html;3.3V LDO Voltage Regulator
-PCM5102AIPWR;1;$2.74;https://www.lcsc.com/product-detail/C1520792.html;I2S Audio DAC Chip
-Display:CR2013-MI2120;1;;https://www.aliexpress.com/item/1005004557916570.html;2.8 inch tft display
-CP2102N-A02-GQFN24R;1;;https://www.lcsc.com/product-detail/C969151.html;USB-to-UART Bridge
-NPN Transistor;2;$0.60;https://www.lcsc.com/product-detail/C2131.html;NPN Transistor
-TYPE-C 16PIN 2MD(073);1;$1.41;https://www.lcsc.com/product-detail/C2765186.html;USB type c16pin
-Micro_SD_Card-DM3AT-SF-PEJM5;1;$0.89;https://www.lcsc.com/product-detail/C49260564.html;Micro sd card slot
-4-Pin Header (Audio Out);1;$0.16;https://www.lcsc.com/product-detail/C32713270.html;
-RotaryEncoder_Switch;1;$1.89;https://www.lcsc.com/product-detail/C361165.html;knob needed
-Cherry mx 1.00;5;$2.80;https://www.aliexpress.com/item/1005004285423123.html;without keycaps
-Keycaps;5;$5.82;https://www.aliexpress.com/item/1005009384684664.html;my pick
-5.1k Resistor 0603;2;$0.15;https://www.lcsc.com/product-detail/C23186.html;thinking about bigger ones
-10k Resistor 0603;10;$0.17;https://www.lcsc.com/product-detail/C25804.html;same
-470R Resistor 0603;2;$0.20;https://www.lcsc.com/product-detail/C23179.html;same
-4.7k Resistor 0603;1;$0.16;https://www.lcsc.com/product-detail/C23162.html;same
-1k Resistor 0603;2;$0.15;https://www.lcsc.com/product-detail/C21190.html;same
-2.2uF Capacitor 0603;2;$0.55;https://www.lcsc.com/product-detail/C1607.html;same
-1uF Capacitor 0603;2;$0.44;https://www.lcsc.com/product-detail/C15849.html;same
-100nF Capacitor 0603;9;$0.44;https://www.lcsc.com/product-detail/C14663.html;same
-10uF Capacitor 0603;2;$0.21;https://www.lcsc.com/product-detail/C19702.html;same
-2.2nF Capacitor 0603;2;$0.64;https://www.lcsc.com/product-detail/C16033.html;same
-4.7uF Capacitor 0603;2;$0.14;https://www.lcsc.com/product-detail/C19666.html;same
+Item name,Qty,Price (total) USD,Item links,Notes
+ESP32-WROOM-32E-N4,1,$2.85,https://www.lcsc.com/product-detail/C473012.html,Procesor Espressif
+AMS1117-3.3,1,$0.12,https://www.lcsc.com/product-detail/C6186.html,3.3V LDO Voltage Regulator
+PCM5102AIPWR,1,$2.74,https://www.lcsc.com/product-detail/C1520792.html,I2S Audio DAC Chip
+Display:CR2013-MI2120,1,,https://www.aliexpress.com/item/1005004557916570.html,2.8 inch tft display
+CP2102N-A02-GQFN24R,1,,https://www.lcsc.com/product-detail/C969151.html,USB-to-UART Bridge
+NPN Transistor,2,$0.60,https://www.lcsc.com/product-detail/C2131.html,NPN Transistor
+TYPE-C 16PIN 2MD(073),1,$1.41,https://www.lcsc.com/product-detail/C2765186.html,USB type c16pin
+Micro_SD_Card-DM3AT-SF-PEJM5,1,$0.89,https://www.lcsc.com/product-detail/C49260564.html,Micro sd card slot
+4-Pin Header (Audio Out),1,$0.16,https://www.lcsc.com/product-detail/C32713270.html,
+RotaryEncoder_Switch,1,$1.89,https://www.lcsc.com/product-detail/C361165.html,knob needed
+Cherry mx 1.00,5,$2.80,https://www.aliexpress.com/item/1005004285423123.html,without keycaps
+Keycaps,5,$5.82,https://www.aliexpress.com/item/1005009384684664.html,my pick
+5.1k Resistor 0603,2,$0.15,https://www.lcsc.com/product-detail/C23186.html,thinking about bigger ones
+10k Resistor 0603,10,$0.17,https://www.lcsc.com/product-detail/C25804.html,same
+470R Resistor 0603,2,$0.20,https://www.lcsc.com/product-detail/C23179.html,same
+4.7k Resistor 0603,1,$0.16,https://www.lcsc.com/product-detail/C23162.html,same
+1k Resistor 0603,2,$0.15,https://www.lcsc.com/product-detail/C21190.html,same
+2.2uF Capacitor 0603,2,$0.55,https://www.lcsc.com/product-detail/C1607.html,same
+1uF Capacitor 0603,2,$0.44,https://www.lcsc.com/product-detail/C15849.html,same
+100nF Capacitor 0603,9,$0.44,https://www.lcsc.com/product-detail/C14663.html,same
+10uF Capacitor 0603,2,$0.21,https://www.lcsc.com/product-detail/C19702.html,same
+2.2nF Capacitor 0603,2,$0.64,https://www.lcsc.com/product-detail/C16033.html,same
+4.7uF Capacitor 0603,2,$0.14,https://www.lcsc.com/product-detail/C19666.html,same
 
 
 
